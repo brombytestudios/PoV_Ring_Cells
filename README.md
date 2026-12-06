@@ -1,41 +1,56 @@
-# PoV Ring Cells
+![PoV Ring Cells](https://cdn.hexium.gg/upload/3534/images/85c88f381ff5702248fd69a8.png)
 
-BepInEx plugin that opens the ring cells of Path of Valheiman (3 to 6) as you earn skill points.
+# PoV Ring Cells (PoV 7 temporary)
+
+> **Unofficial sub mod** by Valheim_Senfdeckel. It is not part of Path of Valheiman and is not made, supported or endorsed by treextr or by the authors of the other mods it works with.
+
+> **Temporary package for Path of Valheiman 7 (beta).** PoV 7 is not on Hexium yet: install **Path of Valheiman 7.0.2** yourself. This package exists until PoV 7 is released.
+
+Unofficial add-on for **Path of Valheiman 7.0.2** together with **PoV Gem Rows 2.x**: your ring cells open step by step.
 
 ## Features
 
-- Raises the result of PoV's ring cell count (`PassiveTree.Gear.State.RingCount`) with a Harmony postfix: 2 cells plus one for each reached threshold, at most 6.
-- Default thresholds are 50, 100, 150 and 200 earned skill points. They can be changed (up to 4 values).
-- Counts PoV's earned points (level, dungeon bosses, monoliths, caves, bonus), whether they are spent or not.
-- Talks to PoV only through reflection. If something is missing after a PoV update, it patches nothing and writes a warning to the log.
-- Result cached for a short time; changes of the cell count are logged.
+- Two ring cells are open from the start. Cells 3 to 6 open with the ring unlocks in PoV Gem Rows (3 Swamp, 4 Plains, 5 Mistlands, 6 Ashlands; paid with level and items there).
+- PoV's own "One More Ring" node no longer opens a cell; the cells come only from the unlocks.
+- **One-time move:** rings in cells that are locked now go back to you as the same items: first your bag, then an equipped backpack (AdventureBackpacks). If both are full, the ring stays without effect and the next spawn tries again. Never the ground.
 
-## Requirements
+## Screenshots
 
-- Valheim with BepInEx.
-- Path of Valheiman 6.0.16 (hard dependency).
+The ring cells in the equipment panel (right column). Two are open from the start; the others open with the ring unlocks in PoV Gem Rows.
 
-Unofficial add-on for Path of Valheiman by treextr, not affiliated with or endorsed by treextr. It ships no Path of Valheiman code or graphics and hooks into PoV at runtime.
+![Ring cells in the equipment panel](https://cdn.hexium.gg/upload/3534/images/df244fc1d8f00fbe1891bfcc.jpg)
 
 ## Installation
 
-Put the DLL into `BepInEx/plugins/PoV_Ring_Cells/`.
+Install with a mod manager (for example Gale), or put the DLL into `BepInEx/plugins/Valheim_Senfdeckel-PoV_Ring_Cells_PoV_7_temporary/`.
 
-Client only. The config is local to each player and is not synced from the server.
+**Client only.** Gem Rows itself also belongs on the server.
 
 ## Configuration
 
-`BepInEx/config/senfdeckel.povringcells.cfg` (descriptions in the file are in German):
+`BepInEx/config/senfdeckel.povringcells.cfg`:
 
 | Section | Setting | Default | Meaning |
 |---|---|---|---|
-| Ring cells | Enabled | true | Ring cells 3 to 6 open by earned points; off = PoV's 2 cells |
-| Ring cells | Skill point thresholds | 50,100,150,200 | Earned points at which one more ring cell opens |
+| Ring cells | Enabled | true | Ring cells follow the Gem Rows unlocks; false = as in PoV (2 cells) |
+
+## Compatibility
+
+- Requires Path of Valheiman **7.0.2 (beta)**. Made for PoV Gem Rows 2.x; without it only the first two ring cells are open. AdventureBackpacks is optional.
+- Version 2.0.1 is in use by our players since 2026-12-05 (client only); the move of rings to bag and backpack was checked in our playtest.
+
+## Credits
+
+- [Path of Valheiman](https://valheim.hexium.gg/mods/treextr/PathOfValheiman) by treextr. This is an **unofficial add-on**, not affiliated with or endorsed by treextr. It ships no Path of Valheiman code or graphics and hooks into PoV at runtime.
+- Icons and models are original work, rendered with the author's own tools.
 
 ## Building
 
-C# 5, compiled with `csc` from .NET Framework 4 via `Build-PoVRingCells.ps1`. The script expects a local Valheim dedicated server with BepInEx and PoV next to the Tools folder; adjust the paths to build elsewhere.
+C# 5, compiled with `csc` from .NET Framework 4 by the `Build-*.ps1` script in this repository. The script expects a
+local Valheim dedicated server with BepInEx (and Path of Valheiman where needed) in a `server` folder next to the
+`Tools` folder this project came from; adjust the paths to build elsewhere. Offline tests, where present, are in `test/`.
 
 ## License
 
-All rights reserved. The source is published for reading and reference; no permission is granted to copy, modify or redistribute it.
+All rights reserved. The source is published for reading and reference; no permission is granted to copy, modify or
+redistribute it. See `LICENSE`.
