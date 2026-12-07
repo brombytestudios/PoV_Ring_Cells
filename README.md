@@ -4,9 +4,9 @@
 
 > **Unofficial sub mod** by Valheim_Senfdeckel. It is not part of Path of Valheiman and is not made, supported or endorsed by treextr or by the authors of the other mods it works with.
 
-> **Temporary package for Path of Valheiman 7 (beta).** PoV 7 is not on Hexium yet: install **Path of Valheiman 7.2.1** yourself. This package exists until PoV 7 is released.
+> **Temporary package for Path of Valheiman 7 (beta).** PoV 7 is not on Hexium yet: install **Path of Valheiman 7** (7.2.1 or 7.3.0) yourself. This package exists until PoV 7 is released.
 
-Unofficial add-on for **Path of Valheiman 7.2.1** together with **PoV Gem Rows 2.x**: your ring cells open step by step.
+Unofficial add-on for **Path of Valheiman 7** (7.2.1 and 7.3.0) together with **PoV Gem Rows 2.x**: your ring cells open step by step.
 
 ## Features
 
@@ -36,7 +36,7 @@ Install with a mod manager (for example Gale), or put the DLL into `BepInEx/plug
 
 ## Compatibility
 
-- Requires Path of Valheiman **7 (beta)**. In use on our server with PoV 7.0.2 and, since 2026-12-07, with **PoV 7.2.1** (there together with PoV Gem Rows 2.1.2; Gem Rows 2.0.4 switches itself off under PoV 7.2.1). Made for PoV Gem Rows 2.x; without it only the first two ring cells are open. AdventureBackpacks is optional.
+- Requires Path of Valheiman **7 (beta)**. In use on our server with PoV 7.0.2, with PoV 7.2.1 (2026-12-07, together with PoV Gem Rows 2.1.2) and, since the evening of 2026-12-07, with **PoV 7.3.0** (together with PoV Gem Rows 2.1.3). Gem Rows 2.0.4, the version this package lists as its dependency, switches itself off under PoV 7.2.1: install the current Gem Rows version there. Made for PoV Gem Rows 2.x; without it only the first two ring cells are open. AdventureBackpacks is optional.
 - Version 2.0.1 is in use by our players since 2026-12-05 (client only); the move of rings to bag and backpack was checked in our playtest.
 
 ## Credits
